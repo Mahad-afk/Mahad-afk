@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101820,50:183B35,100:101820&text=MAHAD%20MASOOD&fontColor=E8F5EE&fontSize=48&fontAlignY=45&desc=BUILDING%20%7C%20LEARNING%20%7C%20ENGINEERING&descAlignY=65&descSize=13" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0F172A,100:14532D&text=MAHAD%20MASOOD&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descAlignY=68&descSize=14" width="100%" />
 
-### Computer Science Student · Software Developer
+### Backend Development · C++ · Python
 
-*I enjoy understanding how things work, building practical software, and turning ideas into working systems.*
+*I build practical software, explore how systems work, and keep learning by shipping projects.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mahad--afk-181717?style=flat-square&logo=github)](https://github.com/Mahad-afk)
+[![GitHub](https://img.shields.io/badge/GitHub-Mahad--afk-24292e?style=flat-square&logo=github)](https://github.com/Mahad-afk)
 
 </div>
 
