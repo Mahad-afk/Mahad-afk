@@ -1,70 +1,43 @@
 # Mahad Masood
 
-**Computer Science Student · Software Developer**
-
-I build practical software, explore how systems work, and keep learning by shipping projects.
-
----
+Computer Science student at **Tbilisi State University** interested in backend development, systems programming, and building useful software.
 
 ## About
 
-I'm Mahad, a Computer Science student at **Tbilisi State University**.
+I enjoy understanding how software works beneath the surface and turning ideas into practical projects. Right now, I'm strengthening my programming fundamentals while learning how to build and ship reliable applications.
 
-I'm interested in backend development, systems programming, software architecture, and building useful products. I learn by taking ideas apart and turning them into working software.
+## Technologies
 
-- **Building:** backend applications, APIs, and full-stack projects.
-- **Learning:** C++, data structures, deployment, and production engineering.
-- **Interested in:** system design, automation, and reliable software.
+- **Languages:** Python, C++, JavaScript, SQL
+- **Backend:** FastAPI, REST APIs, SQLAlchemy
+- **Frontend:** React, Vite
+- **Data:** SQLite, PostgreSQL
+- **Tools:** Git, GitHub, VS Code
 
-## Tech Stack
+## Projects
 
-| Languages | Backend & Data | Tools |
-|:--|:--|:--|
-| Python · C++ | FastAPI · SQLAlchemy | Git · GitHub |
-| JavaScript · SQL | REST APIs · SQLite | VS Code |
-| | PostgreSQL *(exploring)* | Docker *(learning)* |
+- **[OfferShield](https://github.com/Mahad-afk/OfferShield)** — job-offer risk analysis using rule-based checks and AI-assisted reasoning.
+- **[DevTrack](https://github.com/Mahad-afk/devtrack)** — a simple project and task tracker built with React and FastAPI.
+- **[Stock Oracle](https://github.com/Mahad-afk/stock-oracle)** — a stock analysis project combining Python and C++.
 
-## Selected Projects
+## Currently Learning
 
-### OfferShield
-A project exploring job-offer risk analysis through deterministic checks and AI-assisted reasoning.
+- C++ and data structures
+- Backend engineering and API design
+- Docker and application deployment
 
-**Focus:** Python · Backend · AI-assisted analysis
+## GitHub
 
-[View repository](https://github.com/Mahad-afk/OfferShield)
+<div align="center">
 
-### DevTrack
-A lightweight project and task tracker for coursework, side projects, and development work.
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=Mahad-afk&show_icons=true&hide_border=true&theme=default" alt="GitHub statistics" />
 
-**Built with:** React · Vite · FastAPI · SQLAlchemy · SQLite
-
-[View repository](https://github.com/Mahad-afk/devtrack)
-
-### Stock Oracle
-A stock-analysis project with a Python forecasting component and a C++ market-data summary tool.
-
-**Built with:** Python · C++ · CSV
-
-[View repository](https://github.com/Mahad-afk/stock-oracle)
-
-### More in progress
-I use my repositories to experiment, practise fundamentals, and document what I am learning.
-
-[Browse all repositories](https://github.com/Mahad-afk?tab=repositories)
-
-## Current Focus
-
-- Improving C++ and data-structure fundamentals
-- Building reliable backend APIs
-- Learning Docker and deployment workflows
-- Practising software design through real projects
-
-## GitHub Overview
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mahad-afk&show_icons=true&hide_border=true&theme=graywhite)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahad-afk&layout=compact&hide_border=true&theme=graywhite)
+</div>
 
 ---
 
-**Always building. Always improving.**
+<div align="center">
+
+*Building, learning, improving.*
+
+</div>
