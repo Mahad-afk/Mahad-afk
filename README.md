@@ -16,7 +16,7 @@ I enjoy understanding how software works beneath the surface and turning ideas i
 
 ## Projects
 
-- **[OfferShield](https://github.com/Mahad-afk/OfferShield)** — job-offer risk analysis using rule-based checks and AI-assisted reasoning.
+- **[OfferShield](https://github.com/Mahad-afk/OfferShield)** — FastAPI service that flags potential risks in job listings and returns the matching evidence. GitHub Actions tests the API and its non-root Docker container.
 - **[DevTrack](https://github.com/Mahad-afk/devtrack)** — a simple project and task tracker built with React and FastAPI.
 - **[Stock Oracle](https://github.com/Mahad-afk/stock-oracle)** — a stock analysis project combining Python and C++.
 
