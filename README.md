@@ -16,6 +16,7 @@ I enjoy understanding how software works beneath the surface and turning ideas i
 
 ## Projects
 
+- **[USMLE Study Hub](https://github.com/Mahad-afk/usmle-study-hub)** — I built a free study app for medical students with interactive ECG practice, 183 flashcards and a lesson-based tutor. [Try the ECG challenge](https://pulse-atlas-ecg-study.mahad-musood-7140.chatgpt.site/start?via=profile) or [request a university pilot](https://pulse-atlas-ecg-study.mahad-musood-7140.chatgpt.site/start?via=profile#universities).
 - **[OfferShield](https://github.com/Mahad-afk/OfferShield)** — Review job offers with visible rule evidence, optional domain checks and a simple web interface. Redis, browser and non-root container checks run in CI. [Build details](https://github.com/Mahad-afk/OfferShield/pull/3).
 - **[DevTrack](https://github.com/Mahad-afk/devtrack)** — a simple project and task tracker built with React and FastAPI.
 - **[Stock Oracle](https://github.com/Mahad-afk/stock-oracle)** — a stock analysis project combining Python and C++.
