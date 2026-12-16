@@ -21,6 +21,10 @@ I enjoy understanding how software works beneath the surface and turning ideas i
 - **[DevTrack](https://github.com/Mahad-afk/devtrack)** — a simple project and task tracker built with React and FastAPI.
 - **[Stock Oracle](https://github.com/Mahad-afk/stock-oracle)** — a stock analysis project combining Python and C++.
 
+## Open Source
+
+- **[algo-solutions — PR #602](https://github.com/Huerte/algo-solutions/pull/602)** — C++ maximum subarray implementation (Kadane's algorithm) with tests; merged December 14, 2026.
+
 ## Currently Learning
 
 - C++ and data structures
