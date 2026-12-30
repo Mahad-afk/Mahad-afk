@@ -25,6 +25,11 @@ I enjoy understanding how software works beneath the surface and turning ideas i
 
 - **[algo-solutions — PR #602](https://github.com/Huerte/algo-solutions/pull/602)** — C++ maximum subarray implementation (Kadane's algorithm) with tests; merged December 14, 2026.
 
+- **[algo-solutions — PR #861](https://github.com/Huerte/algo-solutions/pull/861)** — C++ monotonic-stack solution and tests for Daily Temperatures; merged December 29, 2026 (AI-assisted).
+- **[DBLP Explorer — PR #291](https://github.com/aliomar139/dblp-explorer/pull/291)** — Topic-count query support and API regression tests; merged December 29, 2026 (AI-assisted).
+- **[DBLP Explorer — PR #313](https://github.com/aliomar139/dblp-explorer/pull/313)** — Equivalent annual publication-trend query phrasing and regression tests; merged December 29, 2026 (AI-assisted).
+- **[FastWorker — PR #109](https://github.com/neul-labs/fastworker/pull/109)** — Delayed-task acknowledgements and result retrieval; AI-assisted draft, pending review.
+
 ## Currently Learning
 
 - C++ and data structures
